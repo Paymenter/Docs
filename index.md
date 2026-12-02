@@ -79,7 +79,7 @@ sponsors:
     url: https://etheron.nl/
     component: etheron
   - name: NoverHost
-    url: https://noverhost.com/
+    url: https://noverhost.de/
     component: noverhost
 
 supportbanner:
