@@ -109,7 +109,9 @@ use Paymenter\Extensions\Others\Example\Middleware\ExampleMiddleware;
     author: 'Your Name',
     url: 'https://yourwebsite.com',
     // Icon can be a URL, relative path or base64 encoded string
-    icon: 'https://paymenter.org/logo-dark.svg'
+    icon: 'https://paymenter.org/logo-dark.svg',
+    // BuiltByBit extension ID
+    extensionId: 'your-extension-id'
 )]
 class Example extends Extension
 {

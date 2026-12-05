@@ -412,6 +412,7 @@ export default {
         {
           text: "Releases",
           items: [
+            { text: "v1.6 Release", link: "/releases/v1.6-release" },
             { text: "v1.5 Release", link: "/releases/v1.5-release" },
             { text: "v1.4 Release", link: "/releases/v1.4-release" },
             { text: "v1.3 Release", link: "/releases/v1.3-release" },
