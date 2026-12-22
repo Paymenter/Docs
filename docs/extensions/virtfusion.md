@@ -43,3 +43,13 @@ You can let your customers tailor their product to meet their needs by offering 
 `ipv4`, `packageId`, `hypervisorId`, `storage`, `memory`, `traffic`, `networkSpeedInbound`, `networkSpeedOutbound`, `cpuCores`, `networkProfile`, `storageProfile`.
 
 For more information on how to utilize configurable options click [here](/docs/guides/config-options.md)
+
+### Relation String Prefix (Optional)
+
+If you use multiple Paymenter installations or billing systems with the same VirtFusion instance, you can configure a unique Relation String Prefix to prevent conflicting user IDs.
+
+For example, setting the prefix to `PM` will use `PM42` as the relation string for a customer with ID `42`.
+
+Leave this field empty to continue using external relational IDs.
+
+If enabling this option on an existing installation, ensure the corresponding relation strings have been assigned to existing users in VirtFusion before enabling it.
